@@ -1,0 +1,5 @@
+student_record
+student_record.exe
+*.o
+students.dat
+temp.dat
