@@ -51,7 +51,7 @@ int main() {
  
 int getMenuChoice() {
     int choice;
-    printf("\n===== STUDENT RECORD MANAGEMENT SYSTEM =====\n");
+    printf("\n------ STUDENT RECORD MANAGEMENT SYSTEM -------\n");
     printf("1. Add Student\n");
     printf("2. View All Students\n");
     printf("3. Search Student by Roll No\n");
